@@ -1,0 +1,74 @@
+{
+  "users": [
+    {
+      "id": 1,
+      "username": "fastcoder",
+      "age": 24,
+      "bio": "Пишу на React, люблю кофе и чистый код",
+      "registeredAt": "2024-03-12"
+    },
+    {
+      "id": 2,
+      "username": "night_owl",
+      "age": 19,
+      "bio": "Студент, учусь фронтенду, катаю сайд-проекты по ночам",
+      "registeredAt": "2024-07-01"
+    },
+    {
+      "id": 3,
+      "username": "marina.dev",
+      "age": 31,
+      "bio": "Тимлид, менторю джунов, обожаю TypeScript",
+      "registeredAt": "2023-11-20"
+    },
+    {
+      "id": 4,
+      "username": "pixel_hunter",
+      "age": 27,
+      "bio": "Дизайнер и верстальщик, пиксель-перфект — мой девиз",
+      "registeredAt": "2024-01-15"
+    },
+    {
+      "id": 5,
+      "username": "gopnik_css",
+      "age": 22,
+      "bio": "Флекс-бокс — мой лучший друг, грид — второй",
+      "registeredAt": "2024-05-30"
+    },
+    {
+      "id": 6,
+      "username": "async_await",
+      "age": 29,
+      "bio": "Бэкендер на Node.js, промисы не промисы, а колбэки не колбэки",
+      "registeredAt": "2023-09-08"
+    },
+    {
+      "id": 7,
+      "username": "tea_frontend",
+      "age": 26,
+      "bio": "Верю в семантическую вёрстку и пью чай вместо кофе",
+      "registeredAt": "2024-02-14"
+    },
+    {
+      "id": 8,
+      "username": "bug_hunter_max",
+      "age": 35,
+      "bio": "QA-инженер, сломаю ваш идеальный интерфейс за 5 минут",
+      "registeredAt": "2023-06-25"
+    },
+    {
+      "id": 9,
+      "username": "stack_overflow_kid",
+      "age": 18,
+      "bio": "Только начал путь, Stack Overflow — дом родной",
+      "registeredAt": "2025-01-03"
+    },
+    {
+      "id": 10,
+      "username": "redux_hater",
+      "age": 33,
+      "bio": "Перешёл на zustand и не оглядываюсь назад",
+      "registeredAt": "2024-10-19"
+    }
+  ]
+}
